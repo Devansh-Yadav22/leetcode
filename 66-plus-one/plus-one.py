@@ -5,11 +5,11 @@ class Solution:
         for i in digits:
             num=num*10+i
         num=num+1
-        num1=num
         
-        while num1>0:
-            lst.append(num1%10)
-            num1=num1//10
+        
+        while num>0:
+            lst.append(num%10)
+            num=num//10
         
         lst.reverse()
         return lst
